@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuXx - Community Lead</title>
+  <meta name="description" content="Portfólio profissional de DuXx, especialista em gestão de comunidades no Discord.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent1: #6a0dad; /* Roxo */
+      --accent2: #3d7eff; /* Azul neon */
+      --accent3: #00e5ff; /* Ciano */
+      --bg-dark: #0a0a0a;
+      --text-dark: #ffffff;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-dark); color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* 🔝 Header fixo no topo */
+    header {
+      position: fixed;
+      top:0; left:0;
+      width:100%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:15px 0;
+      z-index:1000;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(6px);
+    }
+
+    /* 🌐 Menu horizontal */
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+    nav a {
+      text-decoration:none;
+      font-weight:600;
+      color:inherit;
+      position:relative;
+      padding: 6px 8px;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--accent2); }
+    nav a::after {
+      content:"";
+      display:block;
+      height:2px;
+      background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));
+      transform:scaleX(0);
+      transition:transform 0.3s;
+      margin-top:4px;
+    }
+    nav a:hover::after { transform:scaleX(1); }
+
+    section { padding:100px 20px; max-width:1200px; margin:auto; }
+    .hero { text-align:center; padding-top:140px; }
+
+    .avatar {
+      width:170px; height:170px; border-radius:50%;
+      box-shadow:0 0 25px var(--accent1),0 0 50px var(--accent2);
+      animation: pulse 2s infinite alternate;
+    }
+    @keyframes pulse { from { transform:scale(1);} to { transform:scale(1.05);} }
+
+    h1 {
+      font-size:3rem; margin:15px 0;
+      background:linear-gradient(90deg,var(--accent1),var(--accent2),var(--accent3));
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    }
+    h2 { margin:40px 0 20px; font-size:2rem; text-align:center; }
+    .btn {
+      display:inline-block; padding:12px 24px; border-radius:6px;
+      margin:10px; font-weight:600; text-decoration:none;
+      background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      color:#fff; transition:transform 0.3s,box-shadow 0.3s;
+    }
+    .btn:hover { transform:translateY(-4px); box-shadow:0 0 15px var(--accent2); }
+
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px; }
+    .card {
+      background:rgba(20,20,20,0.9); border-radius:12px; padding:20px;
+      text-align:center; transition:transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover { transform:translateY(-6px); box-shadow:0 0 15px var(--accent2); }
+    .card img { width:90px; height:90px; border-radius:50%; margin-bottom:12px; }
+
+    .timeline { border-left:3px solid var(--accent1); padding-left:20px; }
+    .timeline div { margin-bottom:20px; }
+
+    .stars { color: gold; font-size:1.2rem; margin-bottom:10px; }
+
+    footer {
+      text-align:center; padding:30px; background:rgba(0,0,0,0.8); color:#ccc;
+      margin-top:50px;
+    }
+
+    /* 🔥 Fundo animado (fumaça cyber) */
+    #smoke {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: radial-gradient(circle at 20% 20%, rgba(106,13,173,0.2), transparent 40%),
+                  radial-gradient(circle at 80% 40%, rgba(61,126,255,0.15), transparent 50%),
+                  radial-gradient(circle at 50% 80%, rgba(0,229,255,0.15), transparent 40%);
+      background-size: 200% 200%;
+      animation: moveSmoke 25s ease-in-out infinite alternate;
+      z-index: -1;
+    }
+    @keyframes moveSmoke {
+      from { background-position: 0% 0%; }
+      to { background-position: 100% 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div id="smoke"></div>
+  <header>
+    <nav>
+      <a href="#hero">Início</a>
+      <a href="#about">Sobre</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#projects">Projetos</a>
+      <a href="#timeline">Trajetória</a>
+      <a href="#reviews">Avaliações</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contato</a>
+    </nav>
+  </header>
+
+  <!-- 🔥 INÍCIO -->
+  <section class="hero" id="hero">
+    <img src="https://cdn.discordapp.com/avatars/1126922170614960149/8d61db4e867151e0fb3393d8fd0f7f7e.png" class="avatar" alt="DuXx">
+    <h1>DuXx</h1>
+    <h2>Community Lead & Gestor de Comunidades</h2>
+    <a href="https://discord.com/users/1126922170614960149" class="btn">Discord</a>
+    <a href="mailto:duxx.comercial@gmail.com" class="btn">Email</a>
+  </section>
+
+  <!-- 🔥 SOBRE -->
+  <section id="about">
+    <h2>Sobre mim</h2>
+    <p>
+      Sou <b>DuXx</b>, especialista em <b>gestão de comunidades no Discord</b>.  
+      Desde 2021, transformo servidores em espaços organizados, ativos e acolhedores.  
+      Já gerenciei comunidades com mais de <b>120 mil membros</b> e liderei equipes de staff multidisciplinares.  
+      <br><br>
+      Meu estilo une <b>disciplina, estratégia e criatividade</b>.  
+      Também invisto tempo em <b>mentorar staffs</b>, criando líderes dentro das comunidades.  
+    </p>
+  </section>
+
+  <!-- 🔥 HABILIDADES -->
+  <section id="skills">
+    <h2>Habilidades</h2>
+    <div class="grid">
+      <div class="card"><h3>Gestão</h3><p>Planejamento de comunidades +120k membros.</p></div>
+      <div class="card"><h3>Moderação</h3><p>Segurança contra raids, regras claras e engajamento saudável.</p></div>
+      <div class="card"><h3>Liderança</h3><p>Treinamento e organização de staff para grandes equipes.</p></div>
+      <div class="card"><h3>Eventos</h3><p>Criação de atividades interativas para engajar membros.</p></div>
+      <div class="card"><h3>Bots</h3><p>Configuração de automações: música, tickets e rankings.</p></div>
+      <div class="card"><h3>Estratégia</h3><p>Planejamento de crescimento sustentável de servidores.</p></div>
+    </div>
+  </section>
+
+  <!-- 🔥 PROJETOS -->
+  <section id="projects">
+    <h2>Projetos</h2>
+    <div class="grid">
+      <div class="card"><img src="https://cdn.discordapp.com/icons/1220157933493551205/cd7d6bbe3c8769a93be067d8ded64040.png"><h3>The Ocean (50k)</h3><a href="https://discord.gg/sWcn2Wpgr6">discord.gg/sWcn2Wpgr6</a></div>
+      <div class="card"><img src="https://cdn.discordapp.com/icons/1223017279286018069/163e0f8d9ccbc87217140e29ec822f32.png"><h3>Vampzin OFC (7k)</h3><a href="https://discord.gg/4Jmu6dgUUx">discord.gg/4Jmu6dgUUx</a></div>
+      <div class="card"><img src="https://cdn.discordapp.com/icons/937802403946827777/a_99245d3237389a54e084d6ca512572c8.gif"><h3>Mundo da Lua (70k)</h3><a href="https://discord.gg/p9NdbpGfxt">discord.gg/p9NdbpGfxt</a></div>
+    </div>
+  </section>
+
+  <!-- 🔥 TRAJETÓRIA -->
+  <section id="timeline">
+    <h2>Minha trajetória</h2>
+    <div class="timeline">
+      <div><b>2021</b> - Início como moderador voluntário em pequenos servidores.</div>
+      <div><b>2022</b> - Primeiro servidor grande (10k+ membros).</div>
+      <div><b>2023</b> - Liderança em servidores 50k+.</div>
+      <div><b>2024</b> - Coordenação de múltiplos servidores e mentor de staffs.</div>
+      <div><b>2025</b> - Construindo presença profissional como gestor de comunidades digitais.</div>
+    </div>
+  </section>
+
+  <!-- 🔥 AVALIAÇÕES -->
+  <section id="reviews">
+  <h2>Avaliações</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="stars">★★★★★</div>
+      <img src="https://i.pinimg.com/736x/b5/2b/7a/b52b7aae490675bfbc76953b64124158.jpg" alt="Perfil 1">
+      <p>DuXx organizou nosso servidor como nunca antes. Profissional e atencioso.</p>
+      <b> Rafael Costa</b>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★★</div>
+      <img src="https://i.pinimg.com/1200x/b5/d4/ce/b5d4ce10a744861ffd3314d20d116976.jpg" alt="Perfil 2">
+      <p>Graças a ele nossa staff trabalha em harmonia. Excelente líder.</p>
+      <b> Marina Lopes</b>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★☆</div>
+      <img src="https://i.pinimg.com/736x/d3/ba/35/d3ba351eb31f34000a26a221cf68601f.jpg" alt="Perfil 3">
+      <p>Transformou nosso Discord em uma comunidade engajada.</p>
+      <b> Paulinha</b>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★★</div>
+      <img src="https://i.pinimg.com/736x/a9/03/43/a9034335d034455396da894067283dbf.jpg" alt="Perfil 4">
+      <p>Confiável e dedicado. O melhor gestor que já tivemos.</p>
+      <b> Esponge Bob</b>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★☆</div>
+      <img src="https://i.pinimg.com/736x/8f/df/62/8fdf629b565331c63a4c226b6db38315.jpg" alt="Perfil 5">
+      <p>Sempre presente, resolveu nossos problemas rápido.</p>
+      <b> Pedro Henrique</b>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★★</div>
+      <img src="https://images-ext-1.discordapp.net/external/a4iXiNs4EUmRdGOgKuOzscY9hDQFiL4FzfKkHAUTxJM/%3Fsize%3D2048/https/cdn.discordapp.com/avatars/1397289827673837702/bddc3c84cec1e6ef3147a53840f1cde1.png?format=webp&quality=lossless" alt="Perfil 6">
+      <p>Criatividade absurda para eventos e engajamento.</p>
+      <b> Rebolexon_</b>
+    </div>
+  </div>
+</section>
+
+  <!-- 🔥 FAQ -->
+  <section id="faq">
+    <h2>FAQ</h2>
+    <div class="grid">
+      <div class="card"><h3>Você só trabalha com Discord?</h3><p>Discord é meu foco principal, mas aplico estratégias em outras plataformas.</p></div>
+      <div class="card"><h3>Atende servidores pequenos?</h3><p>Sim! Já ajudei comunidades de 50 a 70k membros, mas também apoio servidores iniciantes.</p></div>
+      <div class="card"><h3>Você cria bots?</h3><p>Não programo bots do zero, mas configuro e integro sistemas avançados.</p></div>
+    </div>
+  </section>
+
+<!-- 🔥 CONTATO -->
+<section id="contact">
+  <h2>Contato</h2>
+  <p style="text-align:center; max-width:600px; margin:0 auto 30px;">
+    Tem interesse em me contratar ou quer trocar uma ideia sobre gestão de comunidades?
+    Me envie uma mensagem pelo formulário abaixo. Eu respondo diretamente no <b>meu email</b>.
+  </p>
+
+  <form action="https://formspree.io/f/mwpnjrwe" method="POST" class="contact-form">
+    <label for="name">Nome</label>
+    <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+
+    <label for="message">Mensagem</label>
+    <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+
+    <button type="submit" class="btn">Enviar Mensagem</button>
+  </form>
+</section>
+
+<style>
+  .contact-form {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(20,20,20,0.9);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px var(--accent2);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    animation: fadeIn 1s ease-in-out;
+  }
+  .contact-form label {
+    font-weight: 600;
+    color: var(--accent2);
+    margin-bottom: 4px;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid transparent;
+    background: #111;
+    color: #fff;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+    font-size: 1rem;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    border: 2px solid var(--accent1);
+    box-shadow: 0 0 10px var(--accent1);
+  }
+  .contact-form button {
+    align-self: flex-start;
+  }
+  @keyframes fadeIn {
+    from { opacity:0; transform:translateY(30px); }
+    to { opacity:1; transform:translateY(0); }
+  }
+</style>
+
+
+  <footer>
+    <p>Discord: duxx_ofc | Email: duxx.comercial@gmail.com</p>
+    <p>Todos os direitos reservados © DuXx 2025</p>
+  </footer>
+</body>
+</html>
